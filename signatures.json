@@ -2,7 +2,7 @@
  "format": 1,
  "updated": "2026-12-12",
  "min_app": "0.3.0",
- "app": "0.3.0",
+ "app": "0.4.0",
  "builds": [
   "6B03574B"
  ],
@@ -101,6 +101,7 @@
   "host_level": 1556,
   "host_name": 2304,
   "host_spell_prepare": 1632,
+  "host_swap_sets": 7368,
   "item_class": 8,
   "item_count": 20,
   "item_equip_mask": 40,
@@ -112,6 +113,8 @@
   "primary_skills_count": 8480,
   "session_from_engine": 64,
   "skill_id": 16,
-  "skill_level": 20
+  "skill_level": 20,
+  "swap_entry_size": 12,
+  "swap_set_slots": 14
  }
 }
