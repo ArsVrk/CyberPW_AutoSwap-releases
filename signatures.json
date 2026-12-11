@@ -1,0 +1,117 @@
+{
+ "format": 1,
+ "updated": "2026-12-12",
+ "min_app": "0.3.0",
+ "app": "0.3.0",
+ "builds": [
+  "6B03574B"
+ ],
+ "signatures": {
+  "engine": {
+   "type": "rip_relative",
+   "patterns": [
+    {
+     "id": "P02",
+     "type": "rip_relative",
+     "pattern": "48 8B 05 ?? ?? ?? ?? 45 33 C0 41 8B D6 48 8B 48 38 48 8B 41 48 48 8B 48 48 E8 ?? ?? ?? ?? 48 85 C0",
+     "match_rva_2457": 9038229,
+     "match_count_2457": 1,
+     "disp_offset": 3,
+     "instruction_length": 7
+    },
+    {
+     "id": "P03",
+     "type": "rip_relative",
+     "pattern": "48 8B 05 ?? ?? ?? ?? 4C 8D 4C 24 ?? 8B 92 44 01 00 00 45 33 C0 48 8B 88 E8 03 00 00 E8 ?? ?? ?? ??",
+     "match_rva_2457": 8992987,
+     "match_count_2457": 1,
+     "disp_offset": 3,
+     "instruction_length": 7
+    }
+   ]
+  },
+  "chat_messages": {
+   "type": "rip_relative",
+   "patterns": [
+    {
+     "id": "K08",
+     "type": "rip_relative",
+     "pattern": "4C 8B 15 ?? ?? ?? ?? 49 8D 4A 20 0F 1F 00 44 39 09 74 ?? 48 FF C0 48 83 C1 30",
+     "disp_offset": 3,
+     "instruction_length": 7
+    }
+   ]
+  },
+  "send_game_data": {
+   "type": "function",
+   "patterns": [
+    {
+     "id": "A01",
+     "type": "function",
+     "pattern": "4C 8B DC 49 89 5B 08 49 89 6B 10 49 89 73 18 57 48 83 EC 50 48 8B FA 48 8B F1 48 8D 05 ?? ?? ?? ?? 49 89 43 C8 48 8D 2D ?? ?? ?? ?? 49 89 6B D8 0F 57 C0 F3 0F 7F 44 24 38 49 C7 43 F0 00 00 00 00 C7 44 24 28 22 00 00 00",
+     "match_adjust": 0,
+     "require_unwind": true
+    },
+    {
+     "id": "A02",
+     "type": "relative_call",
+     "pattern": "44 89 73 02 B8 29 00 00 00 66 89 03 40 88 6B 06 40 88 7B 07 85 FF 74 13 4C 8B C7 48 8D 4B 08 49 C1 E0 02 49 8B D7 E8 ?? ?? ?? ?? 48 8B 0D ?? ?? ?? ?? 44 8B C6 48 8B D3 48 8B 49 40 E8 ?? ?? ?? ??",
+     "call_offset": 60,
+     "call_disp_offset": 1,
+     "call_instruction_length": 5
+    }
+   ]
+  },
+  "vt_game_run": {
+   "type": "rtti_vtable",
+   "patterns": [
+    {
+     "id": "V01",
+     "type": "rtti_vtable",
+     "class": "CECGameRun"
+    }
+   ]
+  },
+  "vt_host_player": {
+   "type": "rtti_vtable",
+   "patterns": [
+    {
+     "id": "V02",
+     "type": "rtti_vtable",
+     "class": "CECHostPlayer"
+    }
+   ]
+  }
+ },
+ "structural": {
+  "data_man_from_game": 1000,
+  "ess_bucket_count": 48,
+  "ess_buckets": 24,
+  "ess_map": 6304,
+  "ess_node_id": 20,
+  "ess_node_index": 16,
+  "ess_node_next": 0,
+  "ess_node_type": 12,
+  "ess_type_bases": 6784,
+  "ess_type_sizes": 6816,
+  "game_from_engine": 56,
+  "host_bag_pack": 4936,
+  "host_equip_pack": 4944,
+  "host_from_run": 112,
+  "host_level": 1556,
+  "host_name": 2304,
+  "host_spell_prepare": 1632,
+  "item_class": 8,
+  "item_count": 20,
+  "item_equip_mask": 40,
+  "item_guid1": 60,
+  "item_guid2": 64,
+  "pack_items": 24,
+  "pack_size": 32,
+  "primary_skills_array": 8472,
+  "primary_skills_count": 8480,
+  "session_from_engine": 64,
+  "skill_id": 16,
+  "skill_level": 20
+ }
+}
