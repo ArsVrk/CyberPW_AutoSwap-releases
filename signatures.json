@@ -1,10 +1,11 @@
 {
  "format": 1,
- "updated": "2026-12-12",
+ "updated": "2026-12-14",
  "min_app": "0.3.0",
- "app": "0.14.0",
+ "app": "0.14.1",
  "builds": [
-  "6B03574B"
+  "6B03574B",
+  "6B1F0313"
  ],
  "signatures": {
   "engine": {
@@ -96,9 +97,9 @@
   "ess_type_bases": 6784,
   "ess_type_sizes": 6816,
   "game_from_engine": 56,
-  "genie_item_skill_count": 264,
-  "genie_item_skills": 256,
-  "goblin_skills": 232,
+  "genie_item_skill_count": 272,
+  "genie_item_skills": 264,
+  "goblin_skills": 240,
   "host_bag_pack": 4936,
   "host_equip_pack": 4944,
   "host_from_run": 112,
@@ -116,9 +117,9 @@
   "item_class_genie": 41,
   "item_class_medicine": 9,
   "item_count": 20,
-  "item_equip_mask": 40,
-  "item_guid1": 60,
-  "item_guid2": 64,
+  "item_equip_mask": 48,
+  "item_guid1": 68,
+  "item_guid2": 72,
   "item_tid": 12,
   "medicine_cooldown": 336,
   "pack_items": 24,
